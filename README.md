@@ -33,6 +33,21 @@ Fiz esses projetos acompanhando as aulas da **Imersão Python: do Excel à Anál
 - **Médias móveis** de 7 e 14 dias.
 - **Previsão de preço** com o Prophet, comparando a previsão com o que realmente aconteceu.
 
+## 📂 Onde está o código
+
+O código Python de cada aula está nos notebooks (`aula_02.ipynb` a `aula_05.ipynb`), dentro da pasta da aula. O GitHub mostra os notebooks com o código e os comentários direto no navegador. A Aula 1 não tem Python: é toda no Google Sheets, e as fórmulas estão no README da pasta.
+
+```
+Imersao-Python/
+├── dados/
+│   └── acoes_pura.xlsx          # planilha usada nas aulas 2 e 3
+├── aula-01-.../README.md        # fórmulas do Google Sheets
+├── aula-02-.../aula_02.ipynb
+├── aula-03-.../aula_03.ipynb
+├── aula-04-.../aula_04.ipynb
+└── aula-05-.../aula_05.ipynb
+```
+
 ## ▶️ Como executar
 
 Os notebooks foram feitos no **Google Colab**:
@@ -78,4 +93,6 @@ O segmento e a idade de 7 empresas (Eneva, WEG, SLC Agrícola, Allos, CCR, Cogna
 
 ## 🙏 Créditos
 
-Projeto base da **Imersão Python: do Excel à Análise de Dados**, da **Alura**. A planilha, os exemplos e o código das aulas vieram do material da imersão. Esse é um projeto de estudo, sem fins comerciais.
+Esse é um projeto de estudo feito acompanhando as aulas da **Imersão Python: do Excel à Análise de Dados**, da [**Alura**](https://www.alura.com.br/). A base de ações, as análises e o código vieram do material das aulas.
+
+A planilha da pasta `dados/` foi remontada a partir do que aparece nos vídeos. As cotações das aulas 4 e 5 vêm do [**Yahoo Finance**](https://finance.yahoo.com/), pela biblioteca `yfinance`.
