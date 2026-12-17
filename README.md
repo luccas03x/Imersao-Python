@@ -37,10 +37,9 @@ Fiz esses projetos acompanhando as aulas da **Imersão Python: do Excel à Anál
 
 Os notebooks foram feitos no **Google Colab**:
 
-1. Abra o [Google Colab](https://colab.research.google.com/) e vá em **Arquivo > Fazer upload de notebook**.
-2. Escolha o `.ipynb` da aula.
-3. Nas aulas 2 e 3, faça upload da planilha [`dados/acoes_pura.xlsx`](dados/acoes_pura.xlsx) para a pasta `/content` (ícone de pasta na barra lateral).
-4. Execute as células em ordem.
+1. Abra o notebook da aula aqui no GitHub e clique no botão **Open in Colab** que fica no topo dele.
+2. Nas aulas 2 e 3, faça upload da planilha [`dados/acoes_pura.xlsx`](dados/acoes_pura.xlsx) para a pasta `/content` (ícone de pasta na barra lateral).
+3. Execute as células em ordem.
 
 As aulas 4 e 5 não precisam da planilha: os dados vêm direto da internet pelo `yfinance`.
 
