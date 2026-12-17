@@ -1,4 +1,4 @@
-<h1 align="center">🐍 Imersão Python</h1>
+<h1 align="center">Imersão Python</h1>
 
 <p align="center">
   Do Excel à análise de dados: planilhas, pandas, gráficos de candlestick e previsão de preços de ações com Machine Learning.
