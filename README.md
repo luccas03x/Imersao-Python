@@ -45,12 +45,11 @@ As aulas 4 e 5 não precisam da planilha: os dados vêm direto da internet pelo 
 
 ## 🔧 O que mudou na revisão
 
-Para a revisão, eu contei com a ajuda do **Claude**, que me ajudou a revisar o código e me apontou onde ele estava incompleto e onde estavam os bugs. Estas são as diferenças em relação ao que aparece nas aulas:
+Para a revisão, eu contei com a ajuda do **Claude**, que me ajudou a revisar o código e me apontou onde estava incompleto e onde estavam os bugs. Estas são as diferenças em relação ao que aparece nas aulas:
 
 - **A planilha não é a original.** A `acoes_pura.xlsx` é material da Alura, e eu não tinha o arquivo. A versão da pasta `dados/` foi remontada a partir do que aparece nas aulas: as 81 ações do dia 26/01/2024, com preço de fechamento, variação do dia, quantidade teórica de ações, nome, segmento e idade de cada empresa. Os totais batem com os das aulas (variação total de R$ 13.380.407.048,83). Ela tem só as colunas que o código usa.
 - **Dados de 7 empresas preenchidos à parte.** O segmento e a idade da Eneva, WEG, SLC Agrícola, Allos, CCR, Cogna e ISA CTEEP não aparecem nos vídeos. Preenchi com informações públicas. Isso não muda os totais.
 - **O download das cotações tinha parado de funcionar.** A biblioteca `yfinance` mudou o formato dos dados desde a gravação: não traz mais a coluna `Adj Close` por padrão e devolve as colunas em dois níveis. Com isso, as aulas 4 e 5 davam erro. Acrescentei `auto_adjust=False` e `multi_level_index=False` ao `yf.download`, e na aula 4 uma linha que coloca as colunas na ordem certa antes de renomear.
-- **Comentários cortados na tela.** Na aula 4, dois comentários longos saem cortados na lateral do vídeo. Completei o final deles.
 - **Import do Plotly no começo.** Na aula 3, o `import plotly.express as px` estava na célula do gráfico. Passei para a célula de imports, junto com o pandas.
 - **Notebooks mais fáceis de ver e de rodar.** Acrescentei títulos de seção, notas explicativas e o botão **Open in Colab** em cada notebook, e salvei os notebooks já executados, para os resultados e gráficos aparecerem direto no GitHub.
 
