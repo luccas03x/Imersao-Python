@@ -43,11 +43,16 @@ Os notebooks foram feitos no **Google Colab**:
 
 As aulas 4 e 5 não precisam da planilha: os dados vêm direto da internet pelo `yfinance`.
 
-### Sobre a planilha
+## 🔧 O que mudou na revisão
 
-A planilha original é material da Alura. A versão da pasta `dados/` foi remontada a partir do que aparece nas aulas: as 81 ações do dia 26/01/2024, com preço de fechamento, variação do dia, quantidade teórica de ações, nome, segmento e idade de cada empresa. Os totais batem com os das aulas (variação total de R$ 13.380.407.048,83). Ela tem só as colunas que o código usa.
+Para montar o repositório, eu contei com a ajuda do **Claude**, que leu o código das aulas gravadas, remontou a planilha e corrigiu o que tinha parado de funcionar. Estas são as diferenças em relação ao que aparece nas aulas:
 
-O segmento e a idade de 7 empresas (Eneva, WEG, SLC Agrícola, Allos, CCR, Cogna e ISA CTEEP) não aparecem nos vídeos e foram preenchidos à parte.
+- **A planilha não é a original.** A `acoes_pura.xlsx` é material da Alura, e eu não tinha o arquivo. A versão da pasta `dados/` foi remontada a partir do que aparece nas aulas: as 81 ações do dia 26/01/2024, com preço de fechamento, variação do dia, quantidade teórica de ações, nome, segmento e idade de cada empresa. Os totais batem com os das aulas (variação total de R$ 13.380.407.048,83). Ela tem só as colunas que o código usa.
+- **Dados de 7 empresas preenchidos à parte.** O segmento e a idade da Eneva, WEG, SLC Agrícola, Allos, CCR, Cogna e ISA CTEEP não aparecem nos vídeos. Preenchi com informações públicas. Isso não muda os totais.
+- **O download das cotações tinha parado de funcionar.** A biblioteca `yfinance` mudou o formato dos dados desde a gravação: não traz mais a coluna `Adj Close` por padrão e devolve as colunas em dois níveis. Com isso, as aulas 4 e 5 davam erro. Acrescentei `auto_adjust=False` e `multi_level_index=False` ao `yf.download`, e na aula 4 uma linha que coloca as colunas na ordem certa antes de renomear.
+- **Comentários cortados na tela.** Na aula 4, dois comentários longos saem cortados na lateral do vídeo. Completei o final deles.
+- **Import do Plotly no começo.** Na aula 3, o `import plotly.express as px` estava na célula do gráfico. Passei para a célula de imports, junto com o pandas.
+- **Notebooks mais fáceis de ver e de rodar.** Acrescentei títulos de seção, notas explicativas e o botão **Open in Colab** em cada notebook, e salvei os notebooks já executados, para os resultados e gráficos aparecerem direto no GitHub.
 
 ## 🛠️ Tecnologias
 
