@@ -45,7 +45,7 @@ As aulas 4 e 5 não precisam da planilha: os dados vêm direto da internet pelo 
 
 ## 🔧 O que mudou na revisão
 
-Para montar o repositório, eu contei com a ajuda do **Claude**, que leu o código das aulas gravadas, remontou a planilha e corrigiu o que tinha parado de funcionar. Estas são as diferenças em relação ao que aparece nas aulas:
+Para a revisão, eu contei com a ajuda do **Claude**, que me ajudou a revisar o código e me apontou onde ele estava incompleto e onde estavam os bugs. Estas são as diferenças em relação ao que aparece nas aulas:
 
 - **A planilha não é a original.** A `acoes_pura.xlsx` é material da Alura, e eu não tinha o arquivo. A versão da pasta `dados/` foi remontada a partir do que aparece nas aulas: as 81 ações do dia 26/01/2024, com preço de fechamento, variação do dia, quantidade teórica de ações, nome, segmento e idade de cada empresa. Os totais batem com os das aulas (variação total de R$ 13.380.407.048,83). Ela tem só as colunas que o código usa.
 - **Dados de 7 empresas preenchidos à parte.** O segmento e a idade da Eneva, WEG, SLC Agrícola, Allos, CCR, Cogna e ISA CTEEP não aparecem nos vídeos. Preenchi com informações públicas. Isso não muda os totais.
